@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="基于 OpenLayers 的佛山公共设施地图 Demo，展示 GeoJSON 点位、坐标转换、图层控制与空间范围筛选。"
+    />
+    <title>佛山城市设施地图 | OpenLayers GIS Demo</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" role="img">
+              <path d="M24 4 8 13v22l16 9 16-9V13L24 4Z" fill="none" stroke="currentColor" stroke-width="3"/>
+              <path d="M15 29c5-10 12-14 20-14-2 8-7 15-18 17l-5-2 3-1Z" fill="currentColor"/>
+              <circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="2" opacity=".45"/>
+            </svg>
+          </div>
+          <div>
+            <p class="eyebrow">OpenLayers · GeoJSON · 空间筛选</p>
+            <h1>佛山城市设施地图</h1>
+          </div>
+        </div>
+        <div class="topbar-meta">
+          <span class="status-pill" id="tile-status">
+            <span class="status-dot"></span>
+            底图加载中
+          </span>
+          <span class="header-tag">GIS 学习 Demo</span>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <aside class="sidebar" aria-label="设施筛选与列表">
+          <section class="search-block">
+            <label for="search-input">搜索设施</label>
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <input
+                id="search-input"
+                type="search"
+                autocomplete="off"
+                placeholder="输入名称、区域或地址"
+              />
+            </div>
+          </section>
+
+          <section class="stats" aria-label="地图统计">
+            <div class="stat-card">
+              <strong id="total-count">0</strong>
+              <span>设施点位</span>
+            </div>
+            <div class="stat-card">
+              <strong>5</strong>
+              <span>覆盖区域</span>
+            </div>
+            <div class="stat-card accent">
+              <strong id="visible-count">0</strong>
+              <span>当前显示</span>
+            </div>
+          </section>
+
+          <section class="filter-section">
+            <div class="section-title">
+              <div>
+                <span class="step">01</span>
+                <h2>设施分类</h2>
+              </div>
+              <button class="text-button" id="reset-filters" type="button">重置筛选</button>
+            </div>
+            <div class="category-chips" id="category-chips" role="group" aria-label="设施分类"></div>
+          </section>
+
+          <section class="analysis-section">
+            <div class="section-title">
+              <div>
+                <span class="step">02</span>
+                <h2>附近范围分析</h2>
+              </div>
+              <button class="text-button hidden" id="clear-analysis" type="button">清除范围</button>
+            </div>
+            <div class="analysis-controls">
+              <label class="radius-field" for="radius-select">
+                <span>分析半径</span>
+                <select id="radius-select">
+                  <option value="1">1 km</option>
+                  <option value="3" selected>3 km</option>
+                  <option value="5">5 km</option>
+                </select>
+              </label>
+              <button class="primary-button" id="analyze-button" type="button" disabled>
+                请先选择中心点
+              </button>
+            </div>
+            <p class="analysis-hint" id="analysis-hint">
+              点击地图点位或下方设施卡片，以该设施为中心生成范围圆并筛选附近点位。
+            </p>
+          </section>
+
+          <section class="results-section">
+            <div class="results-heading">
+              <div>
+                <span class="step">03</span>
+                <h2>设施列表</h2>
+              </div>
+              <span id="result-summary">全部设施</span>
+            </div>
+            <div id="facility-list" class="facility-list"></div>
+          </section>
+        </aside>
+
+        <section class="map-area" aria-label="交互式地图">
+          <div id="map"></div>
+
+          <div class="map-note" id="tile-warning" hidden>
+            底图瓦片暂时不可用，矢量点位与交互仍可正常使用。
+          </div>
+
+          <div class="map-overlay legend">
+            <p class="overlay-title">图层图例</p>
+            <div id="legend-items" class="legend-items"></div>
+          </div>
+
+          <div class="map-overlay coordinate-card">
+            <span class="coordinate-label">指针坐标</span>
+            <strong id="coordinate-readout">113.1210°E, 23.0210°N</strong>
+            <span class="coordinate-note">EPSG:4326（已由 EPSG:3857 转换）</span>
+          </div>
+
+          <div class="map-overlay map-tip">
+            <span class="mouse-icon" aria-hidden="true"></span>
+            滚轮缩放 · 拖动地图 · 点击点位查看详情
+          </div>
+
+          <div id="popup" class="ol-popup" role="dialog" aria-label="设施详情">
+            <button class="popup-close" id="popup-close" type="button" aria-label="关闭弹窗">×</button>
+            <div id="popup-content"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

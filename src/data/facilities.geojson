@@ -1,0 +1,225 @@
+{
+  "type": "FeatureCollection",
+  "name": "foshan_demo_public_facilities",
+  "metadata": {
+    "description": "佛山公共设施地图学习 Demo，点位为教学演示坐标，不作为导航或权威设施台账使用。"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "zumiao",
+        "name": "佛山祖庙",
+        "category": "culture",
+        "district": "禅城区",
+        "address": "祖庙街道祖庙路21号",
+        "description": "岭南传统文化地标，可用于演示文化类点位的查询、定位和弹窗展示。"
+      },
+      "geometry": { "type": "Point", "coordinates": [113.1188, 23.0325] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lingnan",
+        "name": "岭南天地",
+        "category": "culture",
+        "district": "禅城区",
+        "address": "祖庙东华里片区",
+        "description": "历史文化街区，适合作为文化游览和城市更新类地图要素。"
+      },
+      "geometry": { "type": "Point", "coordinates": [113.1202, 23.0367] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "foshan-government",
+        "name": "佛山市人民政府",
+        "category": "government",
+        "district": "禅城区",
+        "address": "禅城区季华五路28号",
+        "description": "政务服务类点位，可用于演示行政机构分类与位置查询。"
+      },
+      "geometry": { "type": "Point", "coordinates": [113.1213, 23.0212] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "jihua-park",
+        "name": "季华园",
+        "category": "park",
+        "district": "禅城区",
+        "address": "季华五路与汾江南路交汇处附近",
+        "description": "城市公共绿地，演示公园绿地分类、图层样式与空间距离计算。"
+      },
+      "geometry": { "type": "Point", "coordinates": [113.1245, 23.0115] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "first-hospital",
+        "name": "佛山市第一人民医院",
+        "category": "medical",
+        "district": "禅城区",
+        "address": "禅城区岭南大道北81号",
+        "description": "医疗类公共设施，用于演示分类筛选、附近查询和详情弹窗。"
+      },
+      "geometry": { "type": "Point", "coordinates": [113.1278, 23.0220] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "tongji-metro",
+        "name": "同济路地铁站",
+        "category": "transport",
+        "district": "禅城区",
+        "address": "同济路与汾江中路交叉口附近",
+        "description": "轨道交通站点示例，可用于演示交通设施点位和缓冲区分析。"
+      },
+      "geometry": { "type": "Point", "coordinates": [113.1098, 23.0220] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "qiandenghu-park",
+        "name": "千灯湖公园",
+        "category": "park",
+        "district": "南海区",
+        "address": "桂城街道灯湖西路附近",
+        "description": "南海区城市公园代表点位，适合演示绿地分类和地图定位。"
+      },
+      "geometry": { "type": "Point", "coordinates": [113.1547, 23.0489] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "qiandenghu-metro",
+        "name": "千灯湖地铁站",
+        "category": "transport",
+        "district": "南海区",
+        "address": "桂城街道海八路与桂澜路附近",
+        "description": "交通设施类点位，可演示地铁站搜索、定位与附近设施筛选。"
+      },
+      "geometry": { "type": "Point", "coordinates": [113.1535, 23.0435] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "nanhai-government",
+        "name": "南海区人民政府",
+        "category": "government",
+        "district": "南海区",
+        "address": "桂城街道南海大道北88号附近",
+        "description": "政务类点位，用于演示区域筛选、分类聚合和弹窗属性展示。"
+      },
+      "geometry": { "type": "Point", "coordinates": [113.1437, 23.0288] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "nanhai-wanda",
+        "name": "南海万达广场",
+        "category": "culture",
+        "district": "南海区",
+        "address": "桂城街道桂澜北路28号附近",
+        "description": "城市公共服务与休闲节点示例，可用于演示分类样式与搜索。"
+      },
+      "geometry": { "type": "Point", "coordinates": [113.1580, 23.0300] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "qinghui-garden",
+        "name": "清晖园",
+        "category": "culture",
+        "district": "顺德区",
+        "address": "大良街道清晖路23号",
+        "description": "岭南园林文化地标，适合演示文化类 GeoJSON 点位的定位。"
+      },
+      "geometry": { "type": "Point", "coordinates": [113.2490, 22.8441] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "shunfeng-park",
+        "name": "顺峰山公园",
+        "category": "park",
+        "district": "顺德区",
+        "address": "大良街道南国东路与良逢路附近",
+        "description": "大型城市公园示例，可用于演示公园分类和空间范围分析。"
+      },
+      "geometry": { "type": "Point", "coordinates": [113.2860, 22.8286] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "shunde-government",
+        "name": "顺德区人民政府",
+        "category": "government",
+        "district": "顺德区",
+        "address": "大良街道德民路3号附近",
+        "description": "政务类设施示例，用于演示行政区域属性和地图筛选。"
+      },
+      "geometry": { "type": "Point", "coordinates": [113.2933, 22.8058] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "shunde-library",
+        "name": "顺德图书馆",
+        "category": "culture",
+        "district": "顺德区",
+        "address": "大良街道德胜文化广场附近",
+        "description": "公共文化设施示例，用于演示文化分类与点击弹窗。"
+      },
+      "geometry": { "type": "Point", "coordinates": [113.2869, 22.8289] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sanshui-government",
+        "name": "三水区人民政府",
+        "category": "government",
+        "district": "三水区",
+        "address": "西南街道人民三路附近",
+        "description": "政务类点位，用于演示多区域数据的分类显示。"
+      },
+      "geometry": { "type": "Point", "coordinates": [112.8976, 23.1558] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "sanshui-forest-park",
+        "name": "三水森林公园",
+        "category": "park",
+        "district": "三水区",
+        "address": "西南街道云东海大道附近",
+        "description": "生态公园类点位，适合演示绿地分类和距离计算。"
+      },
+      "geometry": { "type": "Point", "coordinates": [112.8917, 23.1650] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "gaoming-government",
+        "name": "高明区人民政府",
+        "category": "government",
+        "district": "高明区",
+        "address": "荷城街道文汇路附近",
+        "description": "政务类点位，展示佛山不同行政区数据的统一点位表达。"
+      },
+      "geometry": { "type": "Point", "coordinates": [112.8925, 22.9008] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hecheng-park",
+        "name": "荷城公园",
+        "category": "park",
+        "district": "高明区",
+        "address": "荷城街道沧江路附近",
+        "description": "城市公园类点位，用于演示分类样式和附近范围分析。"
+      },
+      "geometry": { "type": "Point", "coordinates": [112.8850, 22.8995] }
+    }
+  ]
+}
