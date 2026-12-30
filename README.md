@@ -134,20 +134,9 @@ foshan-gis-map/
 │   ├── style.css
 │   └── data/facilities.geojson
 ├── docs/
-│   ├── GIS_NOTES.md
-│   ├── RESUME_BULLETS.md
 │   └── screenshots/
 └── package-lock.json
 ```
-
-## 面试时可以重点讲
-
-1. 为什么 GeoJSON 源数据和 OpenLayers 视图之间要做 EPSG:4326 与 EPSG:3857 转换。
-2. 为什么把底图、设施点、空间分析范围拆成不同图层。
-3. 如何通过 `forEachFeatureAtPixel` 完成要素拾取并用 `Overlay` 展示属性。
-4. 为什么缓冲区先按球面生成再投影，而不能错误地只按墨卡托平面距离计算。
-5. 底图瓦片与矢量点位解耦，底图加载失败时点位和空间分析仍可工作。
-6. 当前数据只有 18 个点，因此使用前端内存筛选；数据量增大后可改为 PostGIS/GeoServer 空间查询、矢量切片或后端接口分页。
 
 ## 后续可继续增加
 

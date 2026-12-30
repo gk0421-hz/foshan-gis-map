@@ -616,7 +616,7 @@ buildLegend();
 renderResults();
 selectFeature(featureById.get('zumiao'), { fly: false, scrollCard: false });
 
-// Expose a small read-only diagnostic API for UI tests and interview demonstration.
+// Expose a small read-only diagnostic API for UI tests and technical demonstration.
 window.foshanMapDemo = {
   getState: () => ({ ...state }),
   getVisibleIds: () => getVisibleEntries().map(({ feature }) => feature.getId()),
